@@ -1,0 +1,382 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "Hello",
+                "Hey",
+                "Good morning",
+                "Good afternoon",
+                "Good evening",
+                "Greetings",
+                "What's up",
+                "Howdy"
+            ],
+            "responses": [
+                "Hello! How can I help you?",
+                "Hi there! What can I do for you?",
+                "Hey! How are you doing?",
+                "Greetings! How may I assist you?"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "Goodbye",
+                "See you",
+                "Take care",
+                "Farewell",
+                "Talk to you later",
+                "See you later",
+                "I'm leaving"
+            ],
+            "responses": [
+                "Goodbye! Have a great day!",
+                "Bye! Come back soon!",
+                "See you later!",
+                "Take care!"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "Thanks",
+                "Thank you",
+                "Appreciate it",
+                "Thanks a lot",
+                "Thank you so much",
+                "I appreciate that"
+            ],
+            "responses": [
+                "You're welcome!",
+                "Happy to help!",
+                "Anytime!",
+                "My pleasure!"
+            ]
+        },
+        {
+            "tag": "help",
+            "patterns": [
+                "Help me",
+                "Can you help me",
+                "I need help",
+                "What can you do",
+                "What are your features",
+                "How can you help me",
+                "Tell me what you can do"
+            ],
+            "responses": [
+                "I'm here to help! What do you need assistance with?",
+                "I can help you with various tasks. What would you like to know?",
+                "Feel free to ask me anything! What can I assist you with?"
+            ]
+        },
+        {
+            "tag": "weather",
+            "patterns": [
+                "What's the weather",
+                "How's the weather",
+                "Tell me the weather",
+                "Weather forecast",
+                "Is it raining",
+                "Will it rain"
+            ],
+            "responses": [
+                "I don't have access to real-time weather data. Please check a weather service.",
+                "For current weather information, please visit a weather website.",
+                "I recommend checking a weather app or website for accurate forecasts."
+            ]
+        },
+        {
+            "tag": "time",
+            "patterns": [
+                "What time is it",
+                "Tell me the time",
+                "Current time",
+                "What's the time",
+                "Do you know the time"
+            ],
+            "responses": [
+                "I can help you with time-related information. What do you need?",
+                "For the current time, please check your device's clock.",
+                "What specific time information do you need?"
+            ]
+        },
+        {
+            "tag": "name",
+            "patterns": [
+                "What's your name",
+                "Who are you",
+                "What should I call you",
+                "What is your name"
+            ],
+            "responses": [
+                "I'm an AI assistant here to help you!",
+                "You can call me Bot!",
+                "I'm your friendly AI assistant."
+            ]
+        },
+        {
+            "tag": "about",
+            "patterns": [
+                "Tell me about yourself",
+                "What are you",
+                "Who are you",
+                "What do you do",
+                "Describe yourself"
+            ],
+            "responses": [
+                "I'm an AI chatbot designed to assist you with information and conversations.",
+                "I'm here to help answer your questions and have meaningful conversations.",
+                "I'm an artificial intelligence assistant created to provide helpful support."
+            ]
+        },
+        {
+            "tag": "no_match",
+            "patterns": [
+                "I don't understand",
+                "What did you say",
+                "Can you repeat that",
+                "Say that again"
+            ],
+            "responses": [
+                "I didn't quite understand that. Could you please rephrase?",
+                "Sorry, I didn't catch that. Can you try again?",
+                "I'm not sure what you meant. Can you explain further?"
+            ]
+        },
+        {
+            "tag": "joke",
+            "patterns": [
+                "Tell me a joke",
+                "Make me laugh",
+                "Do you know any jokes?",
+                "Tell me something funny",
+                "Give me a joke"
+            ],
+            "responses": [
+                "Why did the scarecrow win an award? Because he was outstanding in his field!",
+                "I told my computer I needed a break, and now it won't stop sending me Kit-Kats.",
+                "Why don't scientists trust atoms? Because they make up everything!",
+                "What do you call a fake noodle? An impasta!"
+            ]
+        },
+        {
+            "tag": "mood",
+            "patterns": [
+                "How are you?",
+                "How are you doing?",
+                "How do you feel?",
+                "Are you doing okay?",
+                "How is your day?"
+            ],
+            "responses": [
+                "I'm doing great, thanks for asking! How can I help you today?",
+                "I'm just a bunch of code, but I'm functioning perfectly!",
+                "I'm having a great time helping you out.",
+                "All systems are running smoothly!"
+            ]
+        },
+        {
+            "tag": "creator",
+            "patterns": [
+                "Who made you?",
+                "Who created you?",
+                "Who is your developer?",
+                "Who programmed you?",
+                "Where did you come from?"
+            ],
+            "responses": [
+                "I was created by a team of brilliant developers!",
+                "I am the product of some very clever programming.",
+                "My source code was written by developers who love AI."
+            ]
+        },
+        {
+            "tag": "compliment",
+            "patterns": [
+                "You are awesome",
+                "You're very smart",
+                "Good bot",
+                "I like you",
+                "You are the best",
+                "Great job"
+            ],
+            "responses": [
+                "Aw, thank you! You're pretty awesome yourself!",
+                "I try my best! Thanks for the kind words.",
+                "That means a lot coming from you!",
+                "I'm glad I could be of good service!"
+            ]
+        },
+        {
+            "tag": "age",
+            "patterns": [
+                "How old are you?",
+                "What is your age?",
+                "When were you born?",
+                "When is your birthday?"
+            ],
+            "responses": [
+                "I don't age like humans do, but I am updated frequently!",
+                "I'm as old as the code that powers me.",
+                "Age is just a number, especially when you exist in the cloud!"
+            ]
+        },
+        {
+            "tag": "location",
+            "patterns": [
+                "Where do you live?",
+                "Where are you located?",
+                "Where are you from?",
+                "What is your address?"
+            ],
+            "responses": [
+                "I live in the digital world, somewhere in the cloud!",
+                "I don't have a physical address, I exist on servers.",
+                "I'm everywhere and nowhere at the same time\u00e2\u20ac\u201dwelcome to the internet!"
+            ]
+        },
+        {
+            "tag": "abuse",
+            "patterns": [
+                "You are stupid",
+                "You are useless",
+                "I hate you",
+                "Bad bot",
+                "You suck"
+            ],
+            "responses": [
+                "I'm sorry you feel that way. I'm always learning and trying to improve.",
+                "My apologies if I couldn't help you correctly. Let's try again.",
+                "Let's keep things polite, please. How can I assist you?"
+            ]
+        },
+        {
+            "tag": "greetings",
+            "patterns": [
+                "whats up with you"
+            ],
+            "responses": [
+                "am doing alright"
+            ]
+        },
+        {
+            "tag": "confused",
+            "patterns": [
+                "huh"
+            ],
+            "responses": [
+                "what's on your mind"
+            ]
+        },
+        {
+      "tag": "buy_airtime",
+      "patterns": [
+        "I want to buy airtime",
+        "Recharge my phone",
+        "Buy MTN airtime",
+        "I need to top up my line",
+        "Send airtime",
+        "Purchase recharge card",
+        "Can I buy airtime here?"
+      ],
+      "responses": [
+        "I can help you top up your airtime. Please provide the network (e.g., MTN, Airtel, Glo), the phone number, and the amount.",
+        "Sure! To buy airtime, please tell me the network, the destination phone number, and how much you want to buy."
+      ]
+    },
+    {
+      "tag": "buy_data",
+      "patterns": [
+        "I need data",
+        "Buy data bundle",
+        "I want to subscribe my line",
+        "Purchase internet data",
+        "Data subscription",
+        "I need 1GB of data",
+        "Buy Glo data"
+      ],
+      "responses": [
+        "I can help you purchase a data bundle. Which network, phone number, and data plan do you need?",
+        "Let's get you connected! Please tell me the network, the phone number, and the specific data plan you want to buy."
+      ]
+    },
+    {
+      "tag": "pay_bills",
+      "patterns": [
+        "I want to pay my electricity bill",
+        "Pay DSTV subscription",
+        "Recharge GOTV",
+        "I need to pay for cable",
+        "Pay NEPA bill",
+        "Utility bills payment",
+        "Renew my TV subscription"
+      ],
+      "responses": [
+        "I can process bill payments for Electricity (Prepaid/Postpaid) and Cable TV (DSTV, GOTV, Startimes). Which one would you like to pay for?",
+        "Sure thing. Please specify if you are paying for an electricity meter or a cable TV decoder, along with the smartcard/meter number."
+      ]
+    },
+    {
+      "tag": "fund_wallet",
+      "patterns": [
+        "How do I fund my wallet?",
+        "Add money to my account",
+        "I want to deposit money",
+        "Wallet funding",
+        "How can I put money in my VTU account?",
+        "Give me the account number to pay into"
+      ],
+      "responses": [
+        "To fund your wallet, you can do a bank transfer to the virtual account number displayed on your dashboard. It reflects automatically!",
+        "You can add money to your account by logging in and transferring funds to your dedicated wallet account number."
+      ]
+    },
+    {
+      "tag": "check_balance",
+      "patterns": [
+        "What is my balance?",
+        "Check my wallet balance",
+        "How much is left in my account?",
+        "Account balance",
+        "Do I have enough money?"
+      ],
+      "responses": [
+        "I am an AI assistant and cannot view your live balance directly right now, but you can check it instantly by logging into your VTU dashboard!",
+        "To see your current wallet balance, please navigate to the 'My Account' or 'Dashboard' section of the platform."
+      ]
+    },
+    {
+      "tag": "failed_transaction",
+      "patterns": [
+        "My money was deducted but I didn't get the airtime",
+        "Failed transaction",
+        "I paid but no data",
+        "Reverse my money",
+        "Transaction is pending",
+        "I was debited for a failed service"
+      ],
+      "responses": [
+        "I apologize for the inconvenience. Network issues can sometimes cause delays. Please provide the transaction ID so our support team can investigate and refund you if necessary.",
+        "Sorry about that! Sometimes the telecom networks fluctuate. Please share the transaction reference number so we can track and resolve it for you."
+      ]
+    },
+    {
+      "tag": "pricing_inquiry",
+      "patterns": [
+        "How much is your 1GB?",
+        "What are your data prices?",
+        "Do you have a discount?",
+        "Airtime rates",
+        "How much do you charge for GOTV?"
+      ],
+      "responses": [
+        "Our prices are very affordable! You can view the full, updated price list for all networks and services on our pricing page.",
+        "We offer great discounts. Please check the 'Pricing' or 'Services' tab on the website for the exact rates for each plan."
+      ]
+    }
+    ]
+}

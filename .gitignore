@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# ML Model Cache
+data.pickle
+chatbot_model.keras
+
+# Secure Local Profiles
+.vtu_profile.json
